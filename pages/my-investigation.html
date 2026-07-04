@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Investigation</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body data-page-title="My Investigation">
+    <div class="app-shell">
+      <div id="nav-container"></div>
+
+      <main class="content">
+        <h1>My Investigation</h1>
+        
+        <section>
+          <h2>Enter a Guest Code</h2>
+          <div class="code-input-group">
+            <div class="code-entry" aria-label="Guest code entry">
+              <input class="code-slot" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 1" />
+              <input class="code-slot" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 2" />
+              <input class="code-slot" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 3" />
+              <input class="code-slot" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 4" />
+              <input class="code-slot" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 5" />
+              <input class="code-slot" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 6" />
+            </div>
+            <button id="submitCode" type="button">Unlock Clue</button>
+          </div>
+          <div id="codeResult" class="code-result"></div>
+        </section>
+
+        <section>
+          <h2>Your Clues</h2>
+          <div class="clue-filter-bar" role="group" aria-label="Filter clues">
+            <button id="showAllClues" class="clue-filter-btn active" type="button">All</button>
+            <button id="showDoneClues" class="clue-filter-btn" type="button">Done</button>
+            <button id="showPendingClues" class="clue-filter-btn" type="button">Pending</button>
+          </div>
+          <div id="clueList" class="clue-list">
+            <p>No clues collected yet. Enter a guest code to unlock clues.</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Investigation Board</h2>
+          <div id="investigationGrid" class="investigation-grid"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="../scripts/shared-navigation.js"></script>
+    <script src="../scripts/navigation-toggle.js"></script>
+    <script src="../scripts/clue-code-entry.js"></script>
+    <script src="../scripts/investigation-board.js"></script>
+  </body>
+</html>
